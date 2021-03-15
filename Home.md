@@ -25,7 +25,7 @@ Welcome to the Modeling and Simulation for Hybrid Systems Wiki page.
 
 [Development Checklists](development-checklists)
 
-[Modelica Regression Test Development](Developing Regression Tests)
+[Modelica Regression Test Development](Developing-Regression-Tests)
 
 
 ## Modelica and other codes
