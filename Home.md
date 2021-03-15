@@ -30,13 +30,13 @@ Welcome to the Modeling and Simulation for Hybrid Systems Wiki page.
 
 ## Modelica and other codes
 
-[Modelica Environment](Modelica Environment)
+[Modelica Environment](Modelica-Environment)
 
-[Modelica code standards](Modelica Code Standards)
+[Modelica code standards](Modelica-CodeStandards)
 
-[Usage of Dymola Python interface](How to use python dymola interface)
+[Usage of Dymola Python interface](How-to-use-python-dymola-interface)
 
-[PYTHON code standards](Python Code Standards)
+[PYTHON code standards](Python-Code-Standards)
 
 
 
