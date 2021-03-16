@@ -3,10 +3,7 @@
 ## 1. Cloning the HYBRID repository
 The first step in installing the package is to clone the HYBRID repository. To do this, use
 ```
-git clone git@hpcgitlab.inl.gov:hybrid/hybrid.git
-```
-```
-git clone git@hpcgitlab.inl.gov:hybrid/hybrid.git
+git clone git@github.com:idaholab/HYBRID.git
 ```
 
 This will download the repository into a folder called 'hybrid'. To go inside the folder, use
