@@ -5,6 +5,10 @@ The first step in installing the package is to clone the HYBRID repository. To d
 ```
 git clone git@hpcgitlab.inl.gov:hybrid/hybrid.git
 ```
+```
+git clone git@hpcgitlab.inl.gov:hybrid/hybrid.git
+```
+
 This will download the repository into a folder called 'hybrid'. To go inside the folder, use
 ```
 cd hybrid
