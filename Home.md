@@ -5,8 +5,6 @@ Welcome to the Modeling and Simulation for Hybrid Systems Wiki page.
 
 [Get RAVEN as sub-module](GIT_submodule)
 
-[HPC GitLab Connectivity (official INL HPC page)](http://mooseframework.org/wiki/hpcgitlabconnectivity/)
-
 [Installation trouble shooting](Install_troubles)
 
 ## Updating
