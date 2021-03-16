@@ -1,6 +1,6 @@
 ## Running Models
 
-Modelica Models included in the Integrated Energy Systems program include: nuclear reactors [Westinghouse PWR, Generic Modular PWR, and NuScale reactor], hydrogen production, reverse osmosis, two-tank sensible heat storage, thermocline packed bed energy storage, peaking gas turbine models, and stepdown turbines available for rankine system balance of plant components.
+Modelica Models included in the Integrated Energy Systems program include: nuclear reactors [Four Loop PWR, Generic Modular PWR, and Natural Circulation Small Modular Reactor], hydrogen production, reverse osmosis, two-tank sensible heat storage, thermocline packed bed energy storage, peaking gas turbine models, and stepdown turbines available for rankine system balance of plant components.
 
 To operate and maintain the models a regression system was created to ensure all components are still operational during model development and download. It is from this regression system that the user is urged to begin. The *Examples* folder shown below is where the user should begin to understand how a system/model works. 
 
