@@ -22,7 +22,7 @@ Having the `Dymola.mos` file written like this will allow Dymola to automaticall
 ## Test Creation
 To create a regression test once a user develops an example test in the Dymola NHES library can be accomplished through a couple of settings. In the Dymola `simulation setup tab` in the `output` tab uncheck the `store at variable events` box. Then click `store in model` button and check the `output` box, click ok, then click ok again, then Save the model. Example settings are shown below. 
 
-[[pictures/OutputStore.png]]
+[[pictures/Test_Creation.png]]
 
 In the simulateModel command one of the following two flags is required. Either *"numberOfIntervals"* or *"OutputInterval"*. numberOfIntervals tells dymola how many output intervals to make. OutputInterval tells dymola at what timestep interval should an output be present for comparison. The .mat file in the gold folder will need to be run using the same simulateModel command that is present in the .mos file being created. 
 
