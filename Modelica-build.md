@@ -22,7 +22,11 @@ The nominal values for the SMR need to be set to be consistent with the SMR_Coup
 
 [[pictures/SMR_port_a_nominal.png]]
 
+port_a_nominal Values
+
 [[pictures/SMR_port_b_nominal.png]]
+
+port_b_nominal Values
 
 Then from this point it is a matter of telling the systems what control schemes to use. For this system the reactor operates to meet a certain primary system average temperature in accordance with the turbine output. To input this the control system PrimaryHeatSystem.SMR_Generic.CS_SMR_Tave was used with inputs W_turbine = BOP.powerSensor.power and W_Setpoint  = SC.W_totalSetpoint_BOP.  And the turbine control scheme is modified to reflect a once through system type control strategy where the turbine control valve operates to meet a constant pressure in the turbine. While it is noted that is not the official control strategy strictly speaking for the natural circulation reactor system nor is it the one used in load following scenarios in the hybrid repository, it does provide a baseline for which to control the system and modifications can be made from this point.  The power setpoints in the BalanceOfPlant.Turbine.CS_OTSG_Pressure control module are 160MW for both Reactor_Power and Nominal_Power while p_nominal parameter is set to BOP.port_a_nominal.p to ensure a single parameter value is carried throughout the system. Additionally, W_totalSetpoint is set to SC.W_totalSetpoint_BOP. 
 
