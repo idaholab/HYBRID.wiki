@@ -1,4 +1,5 @@
 Welcome to the Modeling and Simulation for Hybrid Systems Wiki page.
+[[pictures/Repository_Structure.png]]
 
 ## Installation
 [Install HYBRID repository and RAVEN sub-module including TEAL plugin](Install_HYBRID)
