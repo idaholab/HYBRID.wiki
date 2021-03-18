@@ -22,11 +22,12 @@ Having the `Dymola.mos` file written like this will allow Dymola to automaticall
 ## Test Creation
 To create a regression test once a user develops an example test in the Dymola NHES library can be accomplished through a couple of settings. In the Dymola `simulation setup tab` in the `output` tab uncheck the `store at variable events` box. Then click `store in model` button and check the `output` box, click ok, then click ok again, then Save the model. Example settings are shown below. 
 
-![OutputStore](uploads/7fc36f9169e21a865c1c40d250315a6b/OutputStore.png)
+[[pictures/OutputStore.png]]
 
 In the simulateModel command one of the following two flags is required. Either *"numberOfIntervals"* or *"OutputInterval"*. numberOfIntervals tells dymola how many output intervals to make. OutputInterval tells dymola at what timestep interval should an output be present for comparison. The .mat file in the gold folder will need to be run using the same simulateModel command that is present in the .mos file being created. 
 
-These can be selected in the Simulation Setup tab of the Dymola GUI and should carry down to the command you copy and paste in the .mos file. An example is shown below of the simulation setup tab. ![Regression_picture](uploads/6378f0db454bfe09aa10d60e448d0c99/Regression_picture.png)
+These can be selected in the Simulation Setup tab of the Dymola GUI and should carry down to the command you copy and paste in the .mos file. An example is shown below of the simulation setup tab. 
+[[pictures/Regression_picture.png]]
 
 
 Then run the simulation, (ideally a test should take less than 100 seconds). On the simulation tab in the command line copy the simulation command. Example below:
@@ -61,11 +62,11 @@ For complex models the initialization phase of a simulation can take the Modelic
 
 Once this file is created it can then be loaded automatically via the continue button in Modelica under the Simulation Tab. Select Continue -> Import Initial -> dsfin.txt
 
-![Import_Initial](uploads/fffad005fa4a179750ecabd90e022522/Import_Initial.png)
+[[pictures/Import_Initial.png]]
 
 Then once the dsfin.txt file is loaded go into the Setup tab and move the time back to start from zero and the end time to the desired simulation point for the test. This is necessary since Dymola assumes the user wants to restart the simulation from where it ended in time as well. This is not the case for the test. Instead the goal is to skip the initialization phase of the simulation and provide a clean solution from which to compare.  
 
-![Move_back_time](uploads/2a921b1b3818db0f2584253ae2672c99/Move_back_time.png)
+[[pictures/Move_back_time.png]]
 
 Simulate this model and save the result file, in this example “NSSS_Test.mat” and place it into the gold folder of the testing system. Additionally, copy and paste the simulateModel command that is in the Dymola gui as the last line of your .mos script file for the test. The first two lines should be translateModel to make sure the right model is loaded into the equation set, followed by the importInitial command that loads all the values into the translated Model. The final command should be the simulateModel command. 
 
