@@ -6,6 +6,7 @@ This focus includes systems that involve the distribution of heat and electrical
 [[pictures/Modular_Park_Start.png]]
 
 Picture of NuScale. 
+
 The first to do is to take a similar example that has the Supervisory Control System in the upper level. In this case the *GenericModularPWR_park* was used. A duplicate class was created and all the components aside the Steam Manifold, Turbine, Simple Breakers, infinite grid, supervisory control system, delay start, and data capacity were removed. See below. 
 
 [[pictures/CouplingCreation.png]]
@@ -14,7 +15,7 @@ Then the primary side of the NuScale was added in this case the *NuScale_Tavepro
 
 [[pictures/CouplingCreation_2.png]]
 
-Then from this point it is a matter of telling the systems what control schemes to use. For this system the reactor operates to meet a certain primary system average temperature in accordance with the turbine output. To input this the control system PrimaryHeatSystem.NuScaleGeneric.CS_NuScale_Tave was used with inputs W_turbine = BOP.powerSensor.power and W_Setpoint  = SC.W_totalSetpoint_BOP.  And the turbine control scheme is modified to reflect a once through system type control strategy where the turbine control valve operates to meet a constant pressure in the turbine. While it is noted that is not the official control strategy strictly speaking for the NuScale system nor is it the one used in load following scenarios in the hybrid repository, it does provide a baseline for which to control the system and modifications can be made from this point.  The power setpoints in the BalanceOfPlant.Turbine.CS_OTSG_Pressure control module are 160MW for both Reactor_Power and Nominal_Power while p_nominal parameter is set to BOP.port_a_nominal.p to ensure a single parameter value is carried throughout the system. Additionally, W_totalSetpoint is set to SC.W_totalSetpoint_BOP. 
+Then from this point it is a matter of telling the systems what control schemes to use. For this system the reactor operates to meet a certain primary system average temperature in accordance with the turbine output. To input this the control system PrimaryHeatSystem.SMR_Generic.CS_SMR_Tave was used with inputs W_turbine = BOP.powerSensor.power and W_Setpoint  = SC.W_totalSetpoint_BOP.  And the turbine control scheme is modified to reflect a once through system type control strategy where the turbine control valve operates to meet a constant pressure in the turbine. While it is noted that is not the official control strategy strictly speaking for the NuScale system nor is it the one used in load following scenarios in the hybrid repository, it does provide a baseline for which to control the system and modifications can be made from this point.  The power setpoints in the BalanceOfPlant.Turbine.CS_OTSG_Pressure control module are 160MW for both Reactor_Power and Nominal_Power while p_nominal parameter is set to BOP.port_a_nominal.p to ensure a single parameter value is carried throughout the system. Additionally, W_totalSetpoint is set to SC.W_totalSetpoint_BOP. 
 
 [[pictures/primary_controller_settings.png]]
 
