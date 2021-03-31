@@ -26,11 +26,11 @@ cd <path to your hybrid repository>/hybrid
 ```
 and run the following command:
 ```
-./scripts/write_hybridrc.py -p DYMOLA_PATH
+./scripts/write_hybridrc.sh -p DYMOLA_PATH
 ```
 where ```DYMOLA_PATH``` is the path to the python_interface ```egg``` folder in the DYMOLA installation. For example,
 ```
-  ./scripts/write_hybridrc.py -p /c/Program\ Files/Dymola\ 2020x/Modelica/Library/python_interface/dymola.egg
+  ./scripts/write_hybridrc.sh -p /c/Program\ Files/Dymola\ 2020x/Modelica/Library/python_interface/dymola.egg
 ```
 
 ### Setup Dymola .mos file load.
