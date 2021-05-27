@@ -19,6 +19,9 @@
 # Citing HYBRID
 
 The official HYBRID references are the following:
+### HYBIRD User Manual
+* https://www.osti.gov/biblio/1760168-hybrid-user-manual -- Frick, K., Alfonsi, A., Rabiti, C. Hybrid User Manual. United States. Idaho National Laboratory. INL/MIS-20-60624. 2021.
+
 ### 2017 Overview Document
 * https://www.osti.gov/biblio/1408526-status-report-modelling-simulation-capabilities-nuclear-renewable-hybrid-energy-systems -- Rabiti, C., Epiney, A., Talbot, P., Kim, J. S., Bragg-Sitton, S., Alfonsi, A., Yigitoglu, A., Greenwood, S., Cetiner, S. M., Ganda, F., and Maronati, G. Status Report on Modelling and Simulation Capabilities for Nuclear-Renewable Hybrid Energy Systems. United States: N. p., 2017. Web. doi:10.2172/1408526.
 
