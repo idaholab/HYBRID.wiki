@@ -19,7 +19,7 @@
 # Citing HYBRID
 
 The official HYBRID references are the following:
-### HYBIRD User Manual
+### HYBRID User Manual
 * https://www.osti.gov/biblio/1760168-hybrid-user-manual -- Frick, K., Alfonsi, A., Rabiti, C. Hybrid User Manual. United States. Idaho National Laboratory. INL/MIS-20-60624. 2021.
 
 ### 2017 Overview Document
