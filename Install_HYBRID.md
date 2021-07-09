@@ -147,7 +147,14 @@ FAILED: 0
 (raven_libraries)
 
 ```
-
+If just a single dymola test needs to be run, execute the following command:
+```
+./run_tests --re tests.dymola_tests.foldername
+```
+so for the SMR_4loop test it would be. 
+```
+./run_tests --re tests.dymola_tests.SMR_4loop
+```
 
 ## 3. Use or develop with the package
 If you are a user, you can use the HYBRID (and RAVEN) package now.
