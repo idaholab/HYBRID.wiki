@@ -1,20 +1,18 @@
 # HYBRID core team
-
-* Cristian Rabiti (Project Manager)
-* Konor Frick (Technical Lead)
-* [Andrea Alfonsi](http://www.andreaalfonsi.net) (Maintainer)
-* Scott Greenwood
-* Daniel Mikkelson
+* Konor Frick (Technical Lead/ Project Lead)
+* Daniel Mikkelson (Maintainer)
 * Amey Shigrekar
+* Scott Greenwood
 * Haoyu Wang
 * Roberto Ponciroli
-
+* Paul Talbot
 
 # Former developers
 * Jong Suk Kim
-* Paul Talbot
 * Aaron S. Epiney
 * Bob Kinoshita
+* Cristian Rabiti 
+* [Andrea Alfonsi](http://www.andreaalfonsi.net)
 
 # Citing HYBRID
 
