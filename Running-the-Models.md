@@ -1,4 +1,3 @@
-## Running Models
 
 Modelica Models included in the Integrated Energy Systems program include: nuclear reactors [Four Loop PWR, Generic Modular PWR, and Natural Circulation Small Modular Reactor], hydrogen production, reverse osmosis, two-tank sensible heat storage, thermocline packed bed energy storage, peaking gas turbine models, and stepdown turbines available for rankine system balance of plant components.
 
