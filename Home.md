@@ -31,7 +31,7 @@
 
 [Modelica Environment](Modelica-Environment)
 
-[Modelica code standards](Modelica-CodeStandards)
+[Modelica code standards](HYBRID-Code-Standards)
 
 [Usage of Dymola Python interface](How-to-use-python-dymola-interface)
 
