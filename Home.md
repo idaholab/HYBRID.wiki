@@ -14,7 +14,7 @@
 [Updating RAVEN sub module](Update_Raven_submodule)
 
 ## Running/Building Integrated Models (For Analysts) 
-[Running the Models](Modelica-models)
+[Running the Models](Configuring-the-Models)
 
 [Configuring the Models](Modelica-build)
 
