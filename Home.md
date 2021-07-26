@@ -6,7 +6,7 @@
 
 [Get RAVEN as sub-module](GIT_submodule)
 
-[Installation trouble shooting](Install_troubles)
+[Installation trouble shooting](Problems-with-Failing-Modelica-Models)
 
 ## Updating
 [Updating existing HYBRID installations](Update_HYBRID)
