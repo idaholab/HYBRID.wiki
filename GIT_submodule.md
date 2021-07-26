@@ -28,14 +28,6 @@ to add RAVEN as a submodule
 git submodule update --init --recursive
 ```
 
-Note1: If you are outside INL, be sure you have the ssh tunnel to INL set-up. For instructions, please check the [HPC GitLab Connectivity](http://mooseframework.org/wiki/hpcgitlabconnectivity/) page.
-
-Note2: Be sure to have the proxy settings correct. See [RAVEN wiki](https://github.com/idaholab/raven/wiki/intallationMain).
-
-Note3: An ssh key needs to be registered for hpcgitlab.inl.gov. This key should be good for both, the HYBRID repository as well as the CashFlow plugin. Instructions to generate and register ssh keys can be found [here](https://hpcgitlab.inl.gov/help/ssh/README).
-
-If you have troubles accessing the repository, see [Installation trouble shooting](/hybrid/hybrid/wikis/Install_troubles).
-
 ```
 --> git submodule update --init --recursive
 Submodule 'raven' (https://github.com/idaholab/raven.git) registered for path 'raven'
