@@ -1,4 +1,3 @@
-## Problem with failing Modelica models
 ### Some passing Modelica tests, other are failing on initial install.
 1. Before running tests, user should ensure that the Dymola settings are appropriately setup for importing of dsfinal.txt files. To do this, Select File --> Options (below Exit):
 
