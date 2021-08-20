@@ -64,7 +64,7 @@ Once this file is created it can then be loaded automatically via the continue b
 
 [[pictures/Import_Initial.png]]
 
-Then once the dsfin.txt file is loaded go into the Setup tab and move the time back to start from zero and the end time to the desired simulation point for the test. This is necessary since Dymola assumes the user wants to restart the simulation from where it ended in time as well. This is not the case for the test. Instead the goal is to skip the initialization phase of the simulation and provide a clean solution from which to compare.  
+Then once the dsfinal.txt file is loaded go into the Setup tab and move the time back to start from zero and the end time to the desired simulation point for the test. This is necessary since Dymola assumes the user wants to restart the simulation from where it ended in time as well. This is not the case for the test. Instead the goal is to skip the initialization phase of the simulation and provide a clean solution from which to compare. To make this time change automatically, the user should change the dsfinal.txt file line 9 to the desired time. 
 
 [[pictures/Move_back_time.png]]
 
@@ -77,3 +77,7 @@ translateModel("NHES.Systems.PrimaryHeatSystem.Westinghouse4LoopPWR.Examples.NSS
 importInitial("./gold/dsfinal.txt");
 simulateModel("NHES.Systems.PrimaryHeatSystem.Westinghouse4LoopPWR.Examples.NSSS_Test", stopTime=10000, numberOfIntervals=250, method="Esdirk45a", resultFile="NSSS_Test");
 ```
+
+## Different Dymola Versions
+
+In the case of some complicated models, it is possible that updates to the Modelica language and to Dymola's solving processes and capabilities will trigger failures in the testing harness even though >99% of the model simulation appears identical. This issue has been noted significantly in primarily large fluid models and the transition between Dymola 2021x (and before) and Dymola 2022. There are a couple of added steps to correct this issue. First, check the simulation output manually to make sure that the overall behavior has not changed (the test output should list variables that are failing the diff test). If the simulation output is reasonably the same, only altering in minor ways (same macro behavior but slightly altered micro behavior), the testing harness can check multiple .mat files in the gold folder. Generate the reference file in the version of Dymola that is currently failing in the test, and insert that .mat file in addition to the originally created file. The testing harness logic now states that if any files match the simulation output, then the test should pass. 
