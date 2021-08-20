@@ -4,7 +4,7 @@
 
 The Dymola Python Interface comes in the form of a few modules at `\Dymola xxxx \Modelica\Library\python_interface\`. The modules are bundled within the `dymola.egg` file. You can unzip this file to have a look inside. In addition, you can open `Dymola xxxx\Modelica\Library\python_interface\doc\index.html` for some rendered html documentation of the available functions.
 
-where `xxxx` is either 2018 or 2020 (depending on the Dymola version we have)
+where `xxxx` is the current version of Dymola (depending on the Dymola version we have)
 
 In addition, there is a section explaining the Dymola Python Interface in the Dymola User Manual Volume 2.
 
