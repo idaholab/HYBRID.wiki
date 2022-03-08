@@ -1,6 +1,25 @@
 ## Welcome to the Hybrid Systems Modeling and Simulation Wiki page.
 [[pictures/IES_top_level_pic.png]]
 
+Publications
+-----
+### Manual
+* [HYBRID User Manual](https://www.osti.gov/biblio/1760168-hybrid-user-manual)
+### Technical Reports
+* [Evaluation of Hydrogen Production Feasibility for a Light Water Reactor in the Midwest](https://www.osti.gov/biblio/1569271-evaluation-hydrogen-production-feasibility-light-water-reactor-midwest)
+* [Status Report on FY2022 Model Development within the Integrated Energy Systems HYBRID Repository](https://www.osti.gov/biblio/1844226-status-report-fy2022-model-development-within-integrated-energy-systems-hybrid-repository)
+* [Thermal Energy Storage Model Development within the Integrated Energy Systems HYBRID Repository](https://www.osti.gov/biblio/1787041-thermal-energy-storage-model-development-within-integrated-energy-systems-hybrid-repository)
+* [Reverse Osmosis and Sensible Heat Thermal Energy Storage](https://www.osti.gov/biblio/1468648-status-report-component-models-developed-modelica-framework-reverse-osmosis-desalination-plant-thermal-energy-storage)
+### Journal Publications
+* [Development of the NuScale Power Module in the INL Modelica Ecosystem](https://www.tandfonline.com/doi/full/10.1080/00295450.2020.1781497)
+* [Modeling the Idaho National Laboratory Thermal-Energy Distribution System (TEDS) in the Modelica Ecosystem](https://www.mdpi.com/1996-1073/13/23/6353)
+* [Modeling, control, and dynamic performance analysis of a reverse osmosis desalination plant integrated within hybrid energy systems](https://www.sciencedirect.com/science/article/pii/S0360544216306600)
+* [Dynamic performance analysis of a high-temperature steam electrolysis plant integrated within nuclear-renewable hybrid energy systems](https://www.sciencedirect.com/science/article/pii/S0306261918310870)
+### Dissertations
+* [Nuclear Integrated Energy System Preliminary Design and Analysis](https://repository.lib.ncsu.edu/bitstream/handle/1840.20/38548/etd.pdf?sequence=1)
+* Modeling and Experimental Validation of Latent Heat Thermal Energy Storage System
+
+
 ## Installation
 [Install HYBRID repository and RAVEN sub-module including TEAL plugin](Install_HYBRID)
 
