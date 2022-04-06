@@ -1,5 +1,7 @@
-## Welcome to the Hybrid Systems Modeling and Simulation Wiki page.
-[[pictures/IES_top_level_pic.png]]
+## Welcome to the Hybrid Systems Modeling and Simulation Wiki page
+
+[[pictures/Logos/HYBRID_Logo_color.png]]
+
 
 Publications
 -----
