@@ -17,6 +17,7 @@ Publications
 * [Modeling the Idaho National Laboratory Thermal-Energy Distribution System (TEDS) in the Modelica Ecosystem](https://www.mdpi.com/1996-1073/13/23/6353)
 * [Modeling, control, and dynamic performance analysis of a reverse osmosis desalination plant integrated within hybrid energy systems](https://www.sciencedirect.com/science/article/pii/S0360544216306600)
 * [Dynamic performance analysis of a high-temperature steam electrolysis plant integrated within nuclear-renewable hybrid energy systems](https://www.sciencedirect.com/science/article/pii/S0306261918310870)
+* [Analysis of controls for integrated energy storage system in energy arbitrage configuration with concrete thermal energy storage](https://www.sciencedirect.com/science/article/pii/S0306261922002471)
 ### Dissertations
 * [Nuclear Integrated Energy System Preliminary Design and Analysis](https://repository.lib.ncsu.edu/bitstream/handle/1840.20/38548/etd.pdf?sequence=1)
 * Modeling and Experimental Validation of Latent Heat Thermal Energy Storage System
