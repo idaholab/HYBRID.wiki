@@ -1,6 +1,7 @@
 # Installing the HYBRID repository including RAVEN (and its plugins) as a sub-module
 
-## 1. Cloning the HYBRID repository
+## 1. Cloning the HYBRID repository and Getting External Properties
+### Cloning HYBRID
 The first step in installing the package is to clone the HYBRID repository. To do this, use
 ```
 git clone git@github.com:idaholab/HYBRID.git
@@ -14,6 +15,15 @@ cd hybrid
 Note: An ssh key needs to be registered for Github.  Instructions to generate and register ssh keys can be found [here](https://hpcgitlab.inl.gov/help/ssh/README).
 
 If you have troubles accessing the repository, see [Installation trouble shooting](/hybrid/hybrid/wikis/Install_troubles).
+
+### Downloading the ExternalMedia Package
+For some of the models the standard material packages available in the Modelica Standard Library are insufficient so we incorporate the external media package CoolProp. 
+
+To properly download the latest version of the ExternalMedia package and make the appropriate machine changes please follow the link below. 
+
+[ExternalMedia Download Video](https://youtu.be/o3u3mPDZ6YA)
+
+
 
 ## 2. Install RAVEN and its plugins as a sub-module
 The next step is to download and install RAVEN and the submodules (e.g. TEAL and TRANSFORM) plugin as a sub-module of the HYBRID repository.
