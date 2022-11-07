@@ -12,7 +12,7 @@ This will download the repository into a folder called 'hybrid'. To go inside th
 cd hybrid
 ```
 
-Note: An ssh key needs to be registered for Github.  Instructions to generate and register ssh keys can be found [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
+Note: An ssh key needs to be registered for Github.  Instructions to generate and register ssh keys can be found [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
 If you have troubles accessing the repository, see [Installation trouble shooting](/hybrid/hybrid/wikis/Install_troubles).
 
