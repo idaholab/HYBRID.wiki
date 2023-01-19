@@ -1,7 +1,17 @@
 ## Welcome to the Hybrid Systems Modeling and Simulation Wiki page
 
 [[pictures/Logos/HYBRID_Logo_color.png]]
+# Dynamic Models Available
+* Nuclear reactors: 4-Loop PWR, LWR-SMR, HTGR (Pebble), SFR^
+* Energy storage: Electric battery, solid media thermal storage, two-tank sensible heat storage, thermocline sensible heat storage, latent heat storage^, compressed air storage^
+* Balance of plant: Rankine cycles using single infinite turbine, two infinite turbines, and three infinite turbines^, Brayton cycle
+* Industrial processes: High temperature steam electrolysis, reverse osmosis desalination
+* Secondary energy supply: natural gas fired turbine, hydrogen turbine
+* IES examples that integrate nuclear reactor, thermal storage, battery storage, balance of plant, industrial process, and grid models
+* IES support subsystems including: switchyards, steam manifold, electricity grid, nuclear components, fluid media packages, nuclear kinetics, mechanical components, piping, and controls
 
+
+^ Denotes components within repository and anticipating further development
 
 Publications
 -----
