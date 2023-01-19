@@ -12,6 +12,7 @@
 
 
 ^ Denotes components within repository and anticipating further development
+* This list will be updated with further development, along with validation and verification metrics. 
 
 Publications
 -----
