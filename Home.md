@@ -1,4 +1,4 @@
-## Welcome to the Hybrid Systems Modeling and Simulation Wiki page
+![alt](url)## Welcome to the Hybrid Systems Modeling and Simulation Wiki page
 
 [[pictures/Logos/HYBRID_Logo_color.png]]
 # Dynamic Models Available
@@ -10,12 +10,15 @@
 * IES examples that integrate nuclear reactor, thermal storage, battery storage, balance of plant, industrial process, and grid models
 * IES support subsystems including: switchyards, steam manifold, electricity grid, nuclear components, fluid media packages, nuclear kinetics, mechanical components, piping, and controls
 
+<img width="1958" height="1078" alt="HYBRID_FY23VVMatrix" src="https://github.com/user-attachments/assets/1ae32ec5-af02-4559-bd3e-eb12b858152f" />
 
 ^ Denotes components within repository and anticipating further development
 * This list will be updated with further development, along with validation and verification metrics. 
 
 Publications
 -----
+<img width="1958" height="1078" alt="HYBRID_FY23VVMatrix" src="https://github.com/user-attachments/assets/1ae32ec5-af02-4559-bd3e-eb12b858152f" />
+
 ### Manual
 * [HYBRID User Manual](https://www.osti.gov/biblio/1760168-hybrid-user-manual)
 ### Technical Reports
