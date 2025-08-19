@@ -14,10 +14,10 @@
 
 ^ Denotes components within repository and anticipating further development
 * This list will be updated with further development, along with validation and verification metrics. 
+<img width="1038" height="1302" alt="Screenshot 2025-08-19 175936" src="https://github.com/user-attachments/assets/a51d362a-92ab-4934-9773-e83c5067e455" />
 
 Publications
 -----
-<img width="1958" height="1078" alt="HYBRID_FY23VVMatrix" src="https://github.com/user-attachments/assets/1ae32ec5-af02-4559-bd3e-eb12b858152f" />
 
 ### Manual
 * [HYBRID User Manual](https://www.osti.gov/biblio/1760168-hybrid-user-manual)
