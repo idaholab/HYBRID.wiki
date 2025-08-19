@@ -10,8 +10,6 @@
 * IES examples that integrate nuclear reactor, thermal storage, battery storage, balance of plant, industrial process, and grid models
 * IES support subsystems including: switchyards, steam manifold, electricity grid, nuclear components, fluid media packages, nuclear kinetics, mechanical components, piping, and controls
 
-<img width="1958" height="1078" alt="HYBRID_FY23VVMatrix" src="https://github.com/user-attachments/assets/1ae32ec5-af02-4559-bd3e-eb12b858152f" />
-
 ^ Denotes components within repository and anticipating further development
 * This list will be updated with further development, along with validation and verification metrics. 
 <img width="1038" height="1302" alt="Screenshot 2025-08-19 175936" src="https://github.com/user-attachments/assets/a51d362a-92ab-4934-9773-e83c5067e455" />
